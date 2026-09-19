@@ -3,7 +3,59 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    
+    <!-- SEO & Identity Meta Tags -->
     <title>Darsh Web Developers</title>
+    <meta name="description" content="Darsh Web Developers is a modern web development organization founded by Darsh Korale. Explore web development plans, digital creation, and our journey in web tech." />
+    <meta name="author" content="Darsh Korale" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Canonical URL (Preserved exactly as requested) -->
+    <link rel="canonical" href="https://darshweb.github.io/Darshwebs/" />
+
+    <!-- Open Graph / Social Metadata -->
+    <meta property="og:title" content="Darsh Web Developers - Web Development by Darsh Korale" />
+    <meta property="og:description" content="A web development project by Darsh Korale focusing on modern, responsive, and functional designs." />
+    <meta property="og:url" content="https://darshweb.github.io/Darshwebs/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Darsh Web Developers" />
+
+    <!-- Structured Data for Person & Organization (SEO for "Darsh Korale" and "Darsh Web Developers") -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://darshweb.github.io/Darshwebs/#person",
+          "name": "Darsh Korale",
+          "url": "https://darshweb.github.io/Darshwebs/",
+          "jobTitle": "Founder",
+          "description": "Darsh Korale is the founder of Darsh Web Developers, focusing on learning web technologies, coding interactive projects, and building modern websites."
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://darshweb.github.io/Darshwebs/#organization",
+          "name": "Darsh Web Developers",
+          "url": "https://darshweb.github.io/Darshwebs/",
+          "founder": {
+            "@id": "https://darshweb.github.io/Darshwebs/#person"
+          },
+          "description": "A web development organization focused on deploying high-speed, secure, and visually breathtaking websites."
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://darshweb.github.io/Darshwebs/#website",
+          "url": "https://darshweb.github.io/Darshwebs/",
+          "name": "Darsh Web Developers",
+          "publisher": {
+            "@id": "https://darshweb.github.io/Darshwebs/#organization"
+          }
+        }
+      ]
+    }
+    </script>
+
     <style>
         /* --- DESIGN SYSTEM & CSS VARIABLES --- */
         :root {
@@ -19,7 +71,11 @@
             --transition-smooth: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
         }
 
-        /* --- GLOBAL BASICS --- */
+        /* --- GLOBAL BASICS & RESPONSIVE RESETS --- */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
         body {
             margin: 0;
             font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
@@ -34,10 +90,12 @@
             display: flex;
             flex-direction: column;
             overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
         }
 
         /* Utility Helpers */
         .hidden { display: none !important; }
+        img { max-width: 100%; height: auto; }
         
         /* --- HIGH-FIDELITY BUTTONS --- */
         .btn {
@@ -112,7 +170,7 @@
             border-radius: 10px; 
             object-fit: cover;
             border: 1.5px solid var(--primary);
-            background: linear-gradient(45deg, var(--secondary), var(--primary)); /* visually pleasing if file missing */
+            background: linear-gradient(45deg, var(--secondary), var(--primary));
         }
 
         .brand-name {
@@ -133,6 +191,14 @@
         }
         .nav-right button { width: auto; margin-top: 0; padding: 8px 16px; } 
 
+        /* --- MAIN CONTENT WRAPPER --- */
+        main {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            width: 100%;
+        }
+
         /* --- AUTH SECTION (Futuristic Glow Card) --- */
         #auth-section {
             display: flex;
@@ -141,7 +207,6 @@
             flex-grow: 1;
             width: 100%;
             padding: 40px 20px;
-            box-sizing: border-box;
         }
 
         .auth-container {
@@ -157,7 +222,6 @@
             text-align: center;
             position: relative;
             transition: var(--transition-smooth);
-            box-sizing: border-box;
         }
 
         .auth-container:hover {
@@ -165,7 +229,7 @@
             box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7), 0 0 40px rgba(0, 229, 255, 0.1);
         }
 
-        .auth-container h2 { 
+        .auth-container h1 { 
             margin-top: 0;
             margin-bottom: 10px; 
             color: #ffffff; 
@@ -183,7 +247,6 @@
         
         input {
             width: 100%;
-            box-sizing: border-box;
             padding: 14px 16px;
             margin: 10px 0;
             background: rgba(3, 5, 10, 0.6);
@@ -219,7 +282,7 @@
             color: var(--text-muted);
             text-align: left;
         }
-        .agree-container input { width: 18px; height: 18px; margin: 0; cursor: pointer; }
+        .agree-container input { width: 18px; height: 18px; margin: 0; cursor: pointer; flex-shrink: 0; }
         .agree-link { color: var(--primary); text-decoration: underline; cursor: pointer; font-weight: bold; }
 
         /* --- PLANS SECTION (Premium Cards) --- */
@@ -228,7 +291,7 @@
             flex-wrap: wrap;
             justify-content: center;
             gap: 24px;
-            padding: 40px;
+            padding: 40px 20px;
             max-width: 1400px;
             margin: 0 auto;
         }
@@ -238,7 +301,8 @@
             border: 1px solid var(--glass-border);
             padding: 30px;
             border-radius: 20px;
-            width: 280px;
+            width: 100%;
+            max-width: 280px;
             display: flex;
             flex-direction: column;
             transition: var(--transition-smooth);
@@ -290,10 +354,10 @@
 
         /* --- MAIN DASHBOARD / REQUEST CONFIRMATION --- */
         #main-website {
+            width: 100%;
             max-width: 800px;
             margin: 60px auto;
             padding: 20px;
-            box-sizing: border-box;
         }
 
         .dashboard-container {
@@ -338,7 +402,6 @@
             transform: scale(0.9);
             transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
             text-align: center;
-            box-sizing: border-box;
         }
         .modal-overlay.active .modal-card {
             transform: scale(1);
@@ -378,6 +441,7 @@
 
         /* --- LARGE LEGAL CONTENT STYLING --- */
         .legal-content {
+            width: 100%;
             max-width: 900px;
             margin: 40px auto;
             padding: 50px;
@@ -389,7 +453,7 @@
             font-size: 1.1rem;
             box-shadow: 0 15px 45px rgba(0, 229, 255, 0.1);
         }
-        .legal-content h1 { color: var(--primary); font-size: 2.4rem; border-bottom: 2px solid var(--secondary); padding-bottom: 12px; font-weight: 800; margin-top: 0; }
+        .legal-content h2 { color: var(--primary); font-size: 2.4rem; border-bottom: 2px solid var(--secondary); padding-bottom: 12px; font-weight: 800; margin-top: 0; }
         .legal-content h3 { color: var(--primary); font-size: 1.5rem; margin-top: 35px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.5px; }
         .legal-content p, .legal-content li { color: #e2e8f0; margin-bottom: 15px; }
         .legal-content ul { padding-left: 20px; }
@@ -402,9 +466,9 @@
             box-shadow: 0 15px 45px rgba(255, 145, 0, 0.15);
         }
         
-        .founder-theme h1, 
         .founder-theme h2, 
-        .founder-theme h3, 
+        .founder-theme h3,
+        .founder-theme h4,
         .founder-theme strong {
             color: var(--orange-main) !important;
             border-bottom-color: var(--orange-main) !important;
@@ -466,6 +530,7 @@
             bottom: 85px;
             right: 20px;
             width: 320px;
+            max-width: calc(100vw - 40px);
             background: rgba(20, 20, 20, 0.95);
             border: 2px solid var(--orange-main);
             padding: 24px;
@@ -493,6 +558,7 @@
             border-radius: 8px;
             background: rgba(0, 0, 0, 0.4);
             border: 1px solid rgba(255,255,255,0.1);
+            flex-grow: 1;
             min-width: 140px;
             height: 52px;
             display: flex;
@@ -514,6 +580,7 @@
             color: #eceff1;
             font-size: 0.85rem;
             transition: var(--transition-smooth);
+            height: 52px;
         }
         .captcha-refresh:hover { 
             background: rgba(0, 229, 255, 0.1); 
@@ -527,6 +594,7 @@
             bottom: 20px;
             left: 20px;
             width: 320px;
+            max-width: calc(100vw - 40px);
             z-index: 1000;
             transition: var(--transition-smooth);
         }
@@ -566,7 +634,7 @@
             flex-direction: column;
             gap: 12px;
         }
-        .msg { padding: 10px 14px; border-radius: 12px; font-size: 0.9rem; max-width: 82%; word-wrap: break-word; line-height: 1.4; }
+        .msg { padding: 10px 14px; border-radius: 12px; font-size: 0.9rem; max-width: 85%; word-wrap: break-word; line-height: 1.4; }
         .bot-msg { background: rgba(0, 229, 255, 0.08); color: #e2e8f0; align-self: flex-start; border-left: 3px solid var(--primary); border-top-left-radius: 2px; }
         .user-msg { background: rgba(255, 145, 0, 0.08); color: #ffcc80; align-self: flex-end; text-align: left; border-right: 3px solid var(--orange-main); border-top-right-radius: 2px; }
         .thinking { opacity: 0.8; font-style: italic; display: flex; align-items: center; gap: 6px; }
@@ -703,12 +771,10 @@
             .nav-right {
                 gap: 12px;
             }
-            .plans-grid {
-                padding: 20px;
-            }
             .legal-content {
                 padding: 30px 20px;
-                margin: 20px;
+                margin: 20px auto;
+                width: calc(100% - 40px);
             }
             #custom-alert {
                 right: 5%;
@@ -723,12 +789,39 @@
                 gap: 10px;
             }
             .captcha-actions {
-                justify-content: space-between;
+                justify-content: flex-end;
             }
-            #chat-widget {
-                left: 10px;
-                right: 10px;
-                width: auto;
+            .captcha-refresh {
+                width: 100%;
+            }
+        }
+        
+        /* Mobile Specific Overrides */
+        @media (max-width: 480px) {
+            .auth-container { 
+                padding: 25px 20px; 
+            }
+            .auth-container h1 { 
+                font-size: 1.5rem; 
+            }
+            .plan-card { 
+                max-width: 100%; 
+                padding: 20px; 
+            }
+            .dashboard-container { 
+                padding: 25px 20px; 
+            }
+            .dashboard-container h1 { 
+                font-size: 2rem; 
+            }
+            .modal-card { 
+                padding: 25px; 
+            }
+            .legal-content h2 { 
+                font-size: 2rem; 
+            }
+            #plans-section h1 { 
+                font-size: 2rem; 
             }
         }
     </style>
@@ -736,17 +829,17 @@
 <body>
 
     <!-- DYNAMIC ISLAND ALERTS -->
-    <div id="custom-alert">
+    <div id="custom-alert" aria-live="assertive">
         <div id="island-box" class="dynamic-island">
             <p id="island-msg"></p>
         </div>
     </div>
 
     <!-- EMAIL SENDER MODAL -->
-    <div id="email-modal" class="modal-overlay">
+    <div id="email-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <div class="modal-card">
             <span class="modal-icon">✉️</span>
-            <h2 class="modal-title">Complete Request</h2>
+            <h2 id="modal-title" class="modal-title">Complete Request</h2>
             <p class="modal-text">To secure your project slot, please email the founder directly. We've compiled a ready-to-go email format specifying your chosen package: <br><strong id="modal-plan-name">Loading Plan...</strong></p>
             <div class="modal-action-box">
                 <button class="btn" onclick="sendClientEmail('gmail')">🚀 Open in Gmail (Web)</button>
@@ -759,257 +852,258 @@
     <!-- HEADER -->
     <header id="main-header" class="hidden">
         <div class="logo-container">
-            <img src="1767803896780.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none'"> 
+            <!-- Fallback handles missing image gracefully while retaining visual identity -->
+            <img src="1767803896780.jpg" alt="Darsh Web Developers Logo" class="logo-img" onerror="this.style.display='none'"> 
             <div class="brand-name">Darsh Web Developers</div>
         </div>
         <div class="nav-right">
             <span id="user-display" style="color: var(--text-muted); font-size: 0.95rem;"></span>
-            <button class="btn" onclick="logout()" style="width: auto;">Log Out</button>
+            <button class="btn" onclick="logout()" style="width: auto;" aria-label="Log out of session">Log Out</button>
         </div>
     </header>
 
-    <!-- AUTHENTICATION LAYOUT -->
-    <div id="auth-section">
-        <!-- LOGIN SECTION -->
-        <div id="login-form" class="auth-container">
-            <h2>Darsh Web Developers</h2>
-            <p class="auth-subtitle">Bring your digital dreams to life</p>
-            <input type="email" id="login-email" placeholder="Gmail Address">
-            <input type="password" id="login-pass" placeholder="Password">
+    <!-- MAIN CONTENT AREA -->
+    <main>
+        <!-- AUTHENTICATION LAYOUT -->
+        <section id="auth-section">
+            <!-- LOGIN SECTION -->
+            <div id="login-form" class="auth-container">
+                <h1>Darsh Web Developers</h1>
+                <p class="auth-subtitle">Bring your digital dreams to life</p>
+                <input type="email" id="login-email" placeholder="Gmail Address" aria-label="Email address">
+                <input type="password" id="login-pass" placeholder="Password" aria-label="Password">
 
-            <div class="captcha-box">
-                <div id="login-captcha-code" class="captcha-code" title="Captcha code"></div>
-                <div class="captcha-actions">
-                    <button type="button" class="captcha-refresh" onclick="refreshCaptcha('login')">Refresh</button>
+                <div class="captcha-box">
+                    <div id="login-captcha-code" class="captcha-code" title="Captcha code"></div>
+                    <div class="captcha-actions">
+                        <button type="button" class="captcha-refresh" onclick="refreshCaptcha('login')" aria-label="Refresh Captcha">Refresh</button>
+                    </div>
+                </div>
+                <input type="text" id="login-captcha-input" placeholder="Enter captcha code" aria-label="Enter captcha code">
+
+                <button class="btn" onclick="handleLogin()">Log In</button>
+                <div class="switch-link" onclick="toggleAuth('register')">New here? Create Account</div>
+                
+                <div style="margin-top: 25px;">
+                    <span class="founder-link" style="margin:0; font-size: 0.9rem;" onclick="showFounder()">About the Founder</span>
                 </div>
             </div>
-            <input type="text" id="login-captcha-input" placeholder="Enter captcha code">
 
-            <button class="btn" onclick="handleLogin()">Log In</button>
-            <div class="switch-link" onclick="toggleAuth('register')">New here? Create Account</div>
-            
-            <div style="margin-top: 25px;">
-                <span class="founder-link" style="margin:0; font-size: 0.9rem;" onclick="showFounder()">About the Founder</span>
+            <!-- REGISTER SECTION -->
+            <div id="register-form" class="auth-container hidden">
+                <h1>Create Account</h1>
+                <p class="auth-subtitle">Start your journey with Darsh Web Developers</p>
+                <input type="email" id="reg-email" placeholder="Enter Gmail Address" aria-label="Enter Email Address">
+                <input type="password" id="reg-pass" placeholder="Create Password" aria-label="Create Password">
+                
+                <div class="captcha-box">
+                    <div id="reg-captcha-code" class="captcha-code" title="Captcha code"></div>
+                    <div class="captcha-actions">
+                        <button type="button" class="captcha-refresh" onclick="refreshCaptcha('reg')" aria-label="Refresh Captcha">Refresh</button>
+                    </div>
+                </div>
+                <input type="text" id="reg-captcha-input" placeholder="Enter captcha code" aria-label="Enter captcha code">
+                
+                <div class="agree-container">
+                    <input type="checkbox" id="agree-check">
+                    <label for="agree-check">I Agree to the <span class="agree-link" onclick="showPolicy()">Terms & Policy</span></label>
+                </div>
+
+                <button class="btn" onclick="handleRegister()">Sign Up</button>
+                <div class="switch-link" onclick="toggleAuth('login')">Have an account? Log In</div>
             </div>
-        </div>
+        </section>
 
-        <!-- REGISTER SECTION -->
-        <div id="register-form" class="auth-container hidden">
-            <h2>Create Account</h2>
-            <p class="auth-subtitle">Start your journey with Darsh Web Developers</p>
-            <input type="email" id="reg-email" placeholder="Enter Gmail Address">
-            <input type="password" id="reg-pass" placeholder="Create Password">
+        <!-- PLANS CATALOGUE -->
+        <section id="plans-section" class="hidden">
+            <div style="text-align: center; margin-top: 40px; padding: 0 20px;">
+                <h1 style="font-size: 2.5rem; margin-bottom: 10px; font-weight: 800;">Select Your Package</h1>
+                <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto 30px auto;">Deploy high-speed, secure, and visually breathtaking websites custom engineered for modern standard capabilities.</p>
+            </div>
             
-            <div class="captcha-box">
-                <div id="reg-captcha-code" class="captcha-code" title="Captcha code"></div>
-                <div class="captcha-actions">
-                    <button type="button" class="captcha-refresh" onclick="refreshCaptcha('reg')">Refresh</button>
+            <div class="plans-grid">
+                <!-- Free Trial -->
+                <article class="plan-card">
+                    <h2 class="plan-title">Free Trial</h2>
+                    <div class="plan-price">₹0</div>
+                    <ul class="plan-features">
+                        <li>SSL Certificate <span>✅</span></li>
+                        <li>5 days Hosting <span>✅</span></li>
+                        <li>GitHub Domain <span>✅</span></li>
+                        <li>Fully Functional <span>✅</span></li>
+                        <li>Website in 4-7 days <span>✅</span></li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="triggerEmailCompose('Free Trial (₹0)')">Select Trial</button>
+                </article>
+
+                <!-- Basic -->
+                <article class="plan-card">
+                    <h2 class="plan-title">Basic</h2>
+                    <div class="plan-price">₹5,099</div>
+                    <ul class="plan-features">
+                        <li>SSL Certificate <span>✅</span></li>
+                        <li>3 Months Hosting <span>✅</span></li>
+                        <li>GitHub Domain <span>✅</span></li>
+                        <li>Fully Functional <span>✅</span></li>
+                        <li>Maintenance <span>✅</span></li>
+                        <li>Free Bug fixes <span>✅</span></li>
+                        <li>Regular Updates <span>✅</span></li>
+                        <li>Website in 4-7 days <span>✅</span></li>
+                        <li>Customer Support <span>✅</span></li>
+                    </ul>
+                    <button class="btn" onclick="triggerEmailCompose('Basic (₹5,099)')">Select Basic</button>
+                </article>
+
+                <!-- Advanced -->
+                <article class="plan-card" style="border-color: var(--secondary);">
+                    <h2 class="plan-title">Advanced</h2>
+                    <div class="plan-price">₹8,499</div>
+                    <ul class="plan-features">
+                        <li>SSL Certificate <span>✅</span></li>
+                        <li>6 Month Hosting <span>✅</span></li>
+                        <li>GitHub Domain <span>✅</span></li>
+                        <li>Fully Functional <span>✅</span></li>
+                        <li>Maintenance <span>✅</span></li>
+                        <li>Free Bug fixes <span>✅</span></li>
+                        <li>Regular Updates <span>✅</span></li>
+                        <li>Website in 4-7 days <span>✅</span></li>
+                        <li>Customer Support <span>✅</span></li>
+                    </ul>
+                    <button class="btn" onclick="triggerEmailCompose('Advanced (₹8,499)')">Select Advanced</button>
+                </article>
+
+                <!-- Ultra -->
+                <article class="plan-card" style="box-shadow: 0 0 15px rgba(0, 229, 255, 0.25); border-color: var(--primary);">
+                    <h2 class="plan-title" style="text-shadow: 0 0 10px var(--primary);">Ultra</h2>
+                    <div class="plan-price">₹11,999</div>
+                    <ul class="plan-features">
+                        <li>SSL Certificate <span>✅</span></li>
+                        <li>1 Year Hosting <span>✅</span></li>
+                        <li>GitHub Domain <span>✅</span></li>
+                        <li>Fully Functional <span>✅</span></li>
+                        <li>Maintenance <span>✅</span></li>
+                        <li>Free Bug fixes <span>✅</span></li>
+                        <li>Regular Updates <span>✅</span></li>
+                        <li>Website in 4-7 days <span>✅</span></li>
+                        <li>Customer Support <span>✅</span></li>
+                    </ul>
+                    <button class="btn" onclick="triggerEmailCompose('Ultra (₹11,999)')">Select Ultra</button>
+                </article>
+
+                <!-- Diamond -->
+                <article class="plan-card" style="box-shadow: 0 0 20px rgba(0, 229, 255, 0.3); border-color: var(--primary);">
+                    <h2 class="plan-title" style="text-shadow: 0 0 12px var(--primary);">Diamond</h2>
+                    <div class="plan-price">₹24,999</div>
+                    <ul class="plan-features">
+                        <li>SSL Certificate <span>✅</span></li>
+                        <li>3 Year Hosting <span>✅</span></li>
+                        <li>GitHub Domain <span>✅</span></li>
+                        <li>Fully Functional <span>✅</span></li>
+                        <li>Maintenance <span>✅</span></li>
+                        <li>Free Bug fixes <span>✅</span></li>
+                        <li>Regular Updates <span>✅</span></li>
+                        <li>Website in 4-7 days <span>✅</span></li>
+                        <li>Customer Support <span>✅</span></li>
+                    </ul>
+                    <button class="btn" onclick="triggerEmailCompose('Diamond (₹24,999)')">Select Diamond</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- CLIENT DESKTOP / MAIN DASHBOARD -->
+        <section id="main-website" class="hidden">
+            <div class="dashboard-container">
+                <img src="1767803896780.jpg" alt="Darsh Web Developers Client Dashboard" style="width: 90px; height: 90px; border-radius: 16px; object-fit: cover; border: 2px solid var(--primary); margin-bottom: 20px;" onerror="this.style.display='none'">
+                <h1 style="color: var(--primary); font-size: 2.5rem; margin-top: 0; margin-bottom: 5px; font-weight: 800;">Darsh Web Developers</h1>
+                <p style="font-size: 1.15rem; color: var(--text-muted); margin-bottom: 30px;">Bringing Your Digital Dreams to Life.</p>
+                
+                <div style="padding: 30px; border: 1px solid var(--secondary); border-radius: 16px; background: rgba(0,0,0,0.3); max-width: 550px; margin: 0 auto;">
+                    <h2 style="margin-top: 0; font-size: 1.3rem;">Request Status: Received</h2>
+                    <p style="color: #cfd8dc; font-size: 0.95rem; line-height: 1.6;">
+                        Please contact us on <strong>webdevelopersdarsh@gmail.com</strong> if your compose windows did not open. We will get in touch with you in less than 24 hours.
+                    </p>
+                    <div style="margin: 20px 0; padding: 15px; background: rgba(0, 229, 255, 0.05); border-radius: 8px; border-left: 4px solid var(--primary);">
+                        <span style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; display: block; letter-spacing: 0.5px;">Your Selected Plan</span>
+                        <strong id="user-current-plan" style="color: var(--primary); font-size: 1.65rem; display: block; margin-top: 5px;">Loading...</strong>
+                    </div>
+                    <button class="btn btn-outline" style="margin-top: 10px;" onclick="changePlan()">Choose Another Plan</button>
                 </div>
             </div>
-            <input type="text" id="reg-captcha-input" placeholder="Enter captcha code">
+        </section>
+
+        <!-- TERMS & CONDITIONS SECTION -->
+        <section id="policy-section" class="hidden legal-content">
+             <h2>Terms of Service</h2>
             
-            <div class="agree-container">
-                <input type="checkbox" id="agree-check">
-                <label for="agree-check">I Agree to the <span class="agree-link" onclick="showPolicy()">Terms & Policy</span></label>
-            </div>
+            <h3>1. Acceptance of Terms</h3>
+            <p>By accessing <strong>Darsh Web Developers' website</strong>, you agree to be bound by these Terms and Conditions. If you do not agree, please do not use our services.</p>
 
-            <button class="btn" onclick="handleRegister()">Sign Up</button>
-            <div class="switch-link" onclick="toggleAuth('login')">Have an account? Log In</div>
-        </div>
-    </div>
+            <h3>2. Service Delivery</h3>
+            <ul>
+                <li>We commit to delivering a functional website within <strong>4-7 business days</strong> according to the design complexity.</li>
+                <li>Clients must provide all necessary images, text, and logos. Delays in providing content will extend the delivery timeline.</li>
+            </ul>
 
-    <!-- PLANS CATALOGUE -->
-    <div id="plans-section" class="hidden">
-        <div style="text-align: center; margin-top: 40px; padding: 0 20px;">
-            <h1 style="font-size: 2.5rem; margin-bottom: 10px; font-weight: 800;">Select Your Package</h1>
-            <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto 30px auto;">Deploy high-speed, secure, and visually breathtaking websites custom engineered for 2026 standard capabilities.</p>
-        </div>
-        
-        <div class="plans-grid">
-            <!-- Free Trial -->
-            <div class="plan-card">
-                <div class="plan-title">Free Trial</div>
-                <div class="plan-price">₹0</div>
-                <ul class="plan-features">
-                    <li>SSL Certificate <span>✅</span></li>
-                    <li>5 days Hosting <span>✅</span></li>
-                    <li>GitHub Domain <span>✅</span></li>
-                    <li>Fully Functional <span>✅</span></li>
-                    <li>Website in 4-7 days <span>✅</span></li>
-                </ul>
-                <button class="btn btn-outline" onclick="triggerEmailCompose('Free Trial (₹0)')">Select Trial</button>
-            </div>
+            <h3>3. Payment & Pricing</h3>
+            <p>All prices displayed on our website are final and inclusive of listed discounts. Payments must be made as per the instruction provided via email communication.</p>
 
-            <!-- Basic -->
-            <div class="plan-card">
-                <div class="plan-title">Basic</div>
-                <div class="plan-price">₹5,099</div>
-                <ul class="plan-features">
-                    <li>SSL Certificate <span>✅</span></li>
-                    <li>3 Months Hosting <span>✅</span></li>
-                    <li>GitHub Domain <span>✅</span></li>
-                    <li>Fully Functional <span>✅</span></li>
-                    <li>Maintenance <span>✅</span></li>
-                    <li>Free Bug fixes <span>✅</span></li>
-                    <li>Regular Updates <span>✅</span></li>
-                    <li>Website in 4-7 days <span>✅</span></li>
-                    <li>Customer Support <span>✅</span></li>
-                </ul>
-                <button class="btn" onclick="triggerEmailCompose('Basic (₹5,099)')">Select Basic</button>
-            </div>
+            <h3>4. Intellectual Property</h3>
+            <p>Once the full payment is received, the ownership of the website code developed for you is transferred to you. However, <strong>Darsh Web Developers</strong> reserves the right to display the project in our portfolio.</p>
 
-            <!-- Advanced -->
-            <div class="plan-card" style="border-color: var(--secondary);">
-                <div class="plan-title">Advanced</div>
-                <div class="plan-price">₹8,499</div>
-                <ul class="plan-features">
-                    <li>SSL Certificate <span>✅</span></li>
-                    <li>6 Month Hosting <span>✅</span></li>
-                    <li>GitHub Domain <span>✅</span></li>
-                    <li>Fully Functional <span>✅</span></li>
-                    <li>Maintenance <span>✅</span></li>
-                    <li>Free Bug fixes <span>✅</span></li>
-                    <li>Regular Updates <span>✅</span></li>
-                    <li>Website in 4-7 days <span>✅</span></li>
-                    <li>Customer Support <span>✅</span></li>
-                </ul>
-                <button class="btn" onclick="triggerEmailCompose('Advanced (₹8,499)')">Select Advanced</button>
-            </div>
+            <h3>5. User Conduct</h3>
+            <p>You agree not to use our services for any illegal activities, including hosting malware, phishing content, or infringing on the copyrights of others.</p>
 
-            <!-- Ultra -->
-            <div class="plan-card" style="box-shadow: 0 0 15px rgba(0, 229, 255, 0.25); border-color: var(--primary);">
-                <div class="plan-title" style="text-shadow: 0 0 10px var(--primary);">Ultra</div>
-                <div class="plan-price">₹11,999</div>
-                <ul class="plan-features">
-                    <li>SSL Certificate <span>✅</span></li>
-                    <li>1 Year Hosting <span>✅</span></li>
-                    <li>GitHub Domain <span>✅</span></li>
-                    <li>Fully Functional <span>✅</span></li>
-                    <li>Maintenance <span>✅</span></li>
-                    <li>Free Bug fixes <span>✅</span></li>
-                    <li>Regular Updates <span>✅</span></li>
-                    <li>Website in 4-7 days <span>✅</span></li>
-                    <li>Customer Support <span>✅</span></li>
-                </ul>
-                <button class="btn" onclick="triggerEmailCompose('Ultra (₹11,999)')">Select Ultra</button>
-            </div>
+            <h3>6. Domain Usage</h3>
+            <ul>
+                <li>We use modern hosting environments.</li>
+                <li>We implement GitHub domains securely for project deployment.</li>
+            </ul>
 
-            <!-- Diamond -->
-            <div class="plan-card" style="box-shadow: 0 0 20px rgba(0, 229, 255, 0.3); border-color: var(--primary);">
-                <div class="plan-title" style="text-shadow: 0 0 12px var(--primary);">Diamond</div>
-                <div class="plan-price">₹24,999</div>
-                <ul class="plan-features">
-                    <li>SSL Certificate <span>✅</span></li>
-                    <li>3 Year Hosting <span>✅</span></li>
-                    <li>GitHub Domain <span>✅</span></li>
-                    <li>Fully Functional <span>✅</span></li>
-                    <li>Maintenance <span>✅</span></li>
-                    <li>Free Bug fixes <span>✅</span></li>
-                    <li>Regular Updates <span>✅</span></li>
-                    <li>Website in 4-7 days <span>✅</span></li>
-                    <li>Customer Support <span>✅</span></li>
-                </ul>
-                <button class="btn" onclick="triggerEmailCompose('Diamond (₹24,999)')">Select Diamond</button>
-            </div>
-        </div>
-    </div>
+            <h3>7. Darsh AI</h3>
+            <ul>
+                <li>Darsh AI operates to answer general website-related queries.</li>
+            </ul>
 
-    <!-- CLIENT DESKTOP / MAIN DASHBOARD -->
-    <div id="main-website" class="hidden">
-        <div class="dashboard-container">
-            <img src="1767803896780.jpg" style="width: 90px; height: 90px; border-radius: 16px; object-fit: cover; border: 2px solid var(--primary); margin-bottom: 20px;" onerror="this.style.display='none'">
-            <h1 style="color: var(--primary); font-size: 2.5rem; margin-top: 0; margin-bottom: 5px; font-weight: 800;">Darsh Web Developers</h1>
-            <p style="font-size: 1.15rem; color: var(--text-muted); margin-bottom: 30px;">Bringing Your Digital Dreams to Life.</p>
+            <h2 style="margin-top: 60px;">Privacy Policy</h2>
             
-            <div style="padding: 30px; border: 1px solid var(--secondary); border-radius: 16px; background: rgba(0,0,0,0.3); max-width: 550px; margin: 0 auto;">
-                <h3 style="margin-top: 0; font-size: 1.3rem;">Request Status: Received</h3>
-                <p style="color: #cfd8dc; font-size: 0.95rem; line-height: 1.6;">
-                    Please contact us on <strong>webdevelopersdarsh@gmail.com</strong> if your compose windows did not open. We will get in touch with you in less than 24 hours.
-                </p>
-                <div style="margin: 20px 0; padding: 15px; background: rgba(0, 229, 255, 0.05); border-radius: 8px; border-left: 4px solid var(--primary);">
-                    <span style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; display: block; letter-spacing: 0.5px;">Your Selected Plan</span>
-                    <strong id="user-current-plan" style="color: var(--primary); font-size: 1.65rem; display: block; margin-top: 5px;">Loading...</strong>
-                </div>
-                <button class="btn btn-outline" style="margin-top: 10px;" onclick="changePlan()">Choose Another Plan</button>
+            <h3>1. Information We Collect</h3>
+            <p>Your email is used exclusively to contact you regarding your website project. We <strong>never</strong> sell or share your email address with third-party marketing companies.</p>
+
+            <h3>2. How We Use Data</h3>
+            <p>We only collect your <strong>Gmail Address</strong> and your <strong>Selected Service Plan</strong>. We do not track your location, browsing history, or personal identity beyond what is required for communication.</p>
+
+            <h3>3. Security Measures</h3>
+            <p>We implement industry-standard security protocols to protect your data. However, as no method of transmission over the internet is 100% secure, we cannot guarantee absolute security.</p>
+
+            <h3>4. Cookies</h3>
+            <p>This website uses local storage to maintain your login session. No tracking cookies are used for advertising purposes.</p>
+            <button class="btn" style="margin-top: 40px;" onclick="closePolicy()">I Have Read & Understood - Close</button>
+        </section>
+
+        <!-- FOUNDER PROFILE SECTION (SEO Optimized for "Darsh Korale") -->
+        <section id="founder-section" class="hidden legal-content founder-theme">
+            <h2 style="border-bottom-color: var(--orange-main);">About the Founder</h2>
+            
+            <div style="margin-bottom:30px;">
+                <h3 style="margin:0; font-size: 2.2rem; color: var(--orange-main);">Darsh Korale</h3>
+                <p style="margin:0; opacity:0.8; font-size:1.2rem; color: #ffcc80;">Founder of Darsh Web Developers</p>
             </div>
-        </div>
-    </div>
 
-    <!-- TERMS & CONDITIONS SECTION -->
-    <div id="policy-section" class="hidden legal-content">
-         <h1>Terms of Service</h1>
-        
-        <h3>1. Acceptance of Terms</h3>
-        <p>By accessing <strong>Darsh Web Developers</strong>, you agree to be bound by these Terms and Conditions. If you do not agree, please do not use our services.</p>
+            <h4 style="color: var(--orange-main); margin-top: 25px; margin-bottom: 10px; font-size: 1.3rem;">The Journey</h4>
+            <p><strong>Darsh Korale</strong> is the founder of Darsh Web Developers. As an enthusiastic and dedicated student of the ever-evolving field of web development, Darsh focuses on mastering modern web technologies, coding interactive digital experiences, and continuously expanding his technical skill set.</p>
+            
+            <p>Darsh Web Developers serves as the central platform for this journey. Driven by a builder's mindset, Darsh brings a strong commitment to understanding the core fundamentals of web performance, responsive UI layouts, and user-centric design principles.</p>
 
-        <h3>2. Service Delivery</h3>
-        <ul>
-            <li>We commit to delivering a functional website within <strong>4-7 business days</strong> according to the design complexity.</li>
-            <li>Clients must provide all necessary images, text, and logos. Delays in providing content will extend the delivery timeline.</li>
-        </ul>
+            <h4 style="color: var(--orange-main); margin-top: 25px; margin-bottom: 10px; font-size: 1.3rem;">Vision & Goals</h4>
+            <ul>
+                <li><strong>Continuous Learning:</strong> Dedicated to mastering HTML, CSS, JavaScript, and modern front-end capabilities.</li>
+                <li><strong>Practical Building:</strong> Focused on creating clean, functional, and visually appealing web projects through hands-on experimentation.</li>
+                <li><strong>Future Ambitions:</strong> Striving to build increasingly complex applications and eventually transition these foundational skills into providing professional web development solutions.</li>
+            </ul>
 
-        <h3>3. Payment & Pricing</h3>
-        <p>All prices displayed on our website are final and inclusive of listed discounts. Payments must be made as per the instruction provided via email communication.</p>
-
-        <h3>4. Intellectual Property</h3>
-        <p>Once the full payment is received, the ownership of the website code developed for you is transferred to you. However, <strong>Darsh Web Developers</strong> reserves the right to display the project in our portfolio.</p>
-
-        <h3>5. User Conduct</h3>
-        <p>You agree not to use our services for any illegal activities, including hosting malware, phishing content, or infringing on the copyrights of others.</p>
-
-        <h3>6. Domain Using</h3>
-        <ul>
-            <li>We don't use old domains.</li>
-            <li>Instead we use new domains which you like.</li>
-            <li>Note: We only use Github Domains.</li>
-        </ul>
-
-        <h3>7. Darsh AI</h3>
-        <ul>
-            <li>Darsh AI can only answer website-related doubts and details.</li>
-        </ul>
-
-        <h1 style="margin-top: 60px;">Privacy Policy</h1>
-        
-        <h3>1. Information We Collect</h3>
-        <p>Your email is used exclusively to contact you regarding your website project. We <strong>never</strong> sell or share your email address with third-party marketing companies.</p>
-
-        <h3>2. How We Use Data</h3>
-        <p>We only collect your <strong>Gmail Address</strong> and your <strong>Selected Service Plan</strong>. We do not track your location, browsing history, or personal identity beyond what is required for communication.</p>
-
-        <h3>3. Security Measures</h3>
-        <p>We implement industry-standard security protocols to protect your data. However, as no method of transmission over the internet is 100% secure, we cannot guarantee absolute security.</p>
-
-        <h3>4. Cookies</h3>
-        <p>This website uses local storage to maintain your login session. No tracking cookies are used for advertising purposes.</p>
-        <button class="btn" style="margin-top: 40px;" onclick="closePolicy()">I Have Read & Understood - Close</button>
-    </div>
-
-    <!-- FOUNDER PROFILE SECTION -->
-    <div id="founder-section" class="hidden legal-content founder-theme">
-        <h1 style="border-bottom-color: var(--orange-main);">About the Founder</h1>
-        
-        <div style="margin-bottom:30px;">
-            <h2 style="margin:0; font-size: 2.2rem; color: var(--orange-main);">Darsh Korale</h2>
-            <p style="margin:0; opacity:0.8; font-size:1.2rem; color: #ffcc80;">Founder & Lead Developer</p>
-        </div>
-
-        <h3>The Vision</h3>
-        <p><strong>Darsh Korale</strong> is an entrepreneur and tech prodigy. While most of his peers are consuming digital content, Darsh is busy creating it.</p>
-        
-        <p>As a specialist in web development, he identifies the critical flaws that hold businesses back—like slow load times and unsatisfactory mobile layouts—and transforms them into high-performance digital assets. He combines the fresh perspective of the next generation with a deep technical understanding of modern web standards.</p>
-
-        <p>Darsh is on a mission to prove that age is no barrier to excellence. He provides business owners with the speed, creativity, and technical edge they need to compete in 2026.</p>
-
-        <h3>Why Work With Darsh?</h3>
-        <ul>
-            <li><strong>Speed:</strong> He builds sites optimized for 2026 standards.</li>
-            <li><strong>Innovation:</strong> A fresh perspective on modern visual layouts.</li>
-            <li><strong>Dedication:</strong> 100% focused on getting results for his clients.</li>
-        </ul>
-
-        <button class="btn btn-outline" style="margin-top: 40px; font-size: 1.1rem; padding: 12px 24px;" onclick="closeFounder()">Back to Site</button>
-    </div>
+            <button class="btn btn-outline" style="margin-top: 40px; font-size: 1.1rem; padding: 12px 24px;" onclick="closeFounder()">Back to Site</button>
+        </section>
+    </main>
 
     <!-- FOOTER -->
     <footer>
@@ -1019,11 +1113,11 @@
             <span onclick="showPolicy()">Terms of Service & Privacy Policy</span>
             <span style="color: #ffd180;" onclick="showFounder()">About Founder</span>
         </div>
-        <p style="opacity:.5; margin-top:20px; font-size: 0.85rem;">© 2026 All Rights Reserved</p>
+        <p style="opacity:.5; margin-top:20px; font-size: 0.85rem;">© 2026 All Rights Reserved. Built by Darsh Korale.</p>
     </footer>
 
     <!-- OFFERS POPUP -->
-    <button class="offer-btn" onclick="toggleOffer()">Offers</button>
+    <button class="offer-btn" onclick="toggleOffer()" aria-label="Toggle Offers">Offers</button>
     <div id="offer-popup" class="offer-popup hidden">
         <h3>Current Promotions</h3>
         <p>There are no active offers right now. Keep checking back for limited seasonal discounts!</p>
@@ -1032,17 +1126,17 @@
 
     <!-- SMART AI CHATBOT -->
     <div id="chat-widget">
-        <div id="chat-header" onclick="toggleChat()">
+        <div id="chat-header" onclick="toggleChat()" role="button" tabindex="0" aria-expanded="false">
             <span>🤖 Darsh AI</span>
             <span id="chat-arrow">▲</span>
         </div>
-        <div id="chat-body" class="hidden">
-            <div id="chat-content">
+        <div id="chat-body" class="hidden" aria-hidden="true">
+            <div id="chat-content" role="log">
                 <div class="msg bot-msg">Hello! I'm Darsh AI. Ask me about our plans, pricing, or the founder! how can I help you today?</div>
             </div>
             <div id="chat-input-box">
-                <input type="text" id="user-query" placeholder="Ask me anything..." onkeypress="if(event.key==='Enter'){ submitPrompt(); }"/>
-                <button id="chat-send-btn" onclick="submitPrompt()">➤</button>
+                <input type="text" id="user-query" placeholder="Ask me anything..." aria-label="Chat input" onkeypress="if(event.key==='Enter'){ submitPrompt(); }"/>
+                <button id="chat-send-btn" onclick="submitPrompt()" aria-label="Send message">➤</button>
             </div>
         </div>
     </div>
@@ -1407,25 +1501,27 @@
         function toggleChat() {
             const body = document.getElementById('chat-body');
             const arrow = document.getElementById('chat-arrow');
+            const header = document.getElementById('chat-header');
             body.classList.toggle('hidden');
             const isHidden = body.classList.contains('hidden');
             body.setAttribute('aria-hidden', isHidden);
+            header.setAttribute('aria-expanded', !isHidden);
             arrow.innerText = isHidden ? '▲' : '▼';
         }
 
         const THINK_TIMES = [2, 3, 4, 5]; // Faster response times (seconds) for dynamic feel
         const aiKnowledge = [
             { keys: ['hi', 'hello', 'hey', 'start', 'greet', 'who are you'], response: "Glad to meet you! I am the Darsh AI. How can I assist you with your digital venture today?" },
-            { keys: ['price', 'cost', 'money', 'rupees', 'how much', 'cheap', 'pay'], response: "Our elite tier plans are: Free Trial (₹0), Basic (₹5,099), Advanced (₹8,499), Ultra (₹11,999), and Diamond (₹24,999)." },
+            { keys: ['price', 'cost', 'money', 'rupees', 'how much', 'cheap', 'pay'], response: "Our tier plans are: Free Trial (₹0), Basic (₹5,099), Advanced (₹8,499), Ultra (₹11,999), and Diamond (₹24,999)." },
             { keys: ['recommend', 'best plan', 'suggest', 'which one', 'help me choose'], response: "For starting agencies, we suggest our Basic Package. If you represent an established enterprise looking for a prolonged premium edge, the Ultra Plan (1 Year Hosting + Full Maintenance) is our best value package." },
-            { keys: ['founder', 'darsh', 'korale', 'ceo', 'who made', 'boss'], response: "Darsh Korale is the Founder and CEO of Darsh Web Developers. He is a technical visionary specialized in creating clean, fast, high-performance web systems." },
-            { keys: ['time', 'days', 'fast', 'how long', 'delivery'], response: "We pride ourselves on speed. All standard projects are fully built, optimized, and deployed in 4 to 7 business days depending on design features." },
+            { keys: ['founder', 'darsh', 'korale', 'ceo', 'who made', 'boss'], response: "Darsh Korale is the Founder of Darsh Web Developers. He is an enthusiastic student of web technologies, coding interactive projects, and building responsive modern websites." },
+            { keys: ['time', 'days', 'fast', 'how long', 'delivery'], response: "We pride ourselves on efficiency. Projects are typically built, optimized, and deployed in 4 to 7 business days depending on design features." },
             { keys: ['compare', 'features', 'all plans'], response: "Our hosting scales from a 5-day trial up to 3 entire years of hosting under our flagship Diamond tier (₹24,999). Every package comes standard with full SSL, GitHub Pages deployment, regular maintenance updates, and round-the-clock developer support." },
             { keys: ['ultra'], response: "The Ultra Plan (₹11,999) features an SSL Certificate, 1 Full Year of secure Hosting, GitHub Domain, regular technical maintenance, complimentary bug resolution, iterative updates, 4-7 day rapid development, and premium user assistance." },
             { keys: ['free', 'trial'], response: "The Free Trial allows you to test drive our workflow. It includes SSL, 5 days of live hosting, and a GitHub domain to evaluate capabilities before purchasing a tier." },
             { keys: ['advanced'], response: "The Advanced Plan (₹8,499) elevates your presence with SSL, 6 Months of high-speed Hosting, GitHub Domain, periodic code maintenance, error patches, updates, and stellar support." },
             { keys: ['basic'], response: "The Basic Plan (₹5,099) serves as a great start. It features SSL, 3 Months of Hosting, GitHub Domain, full build, updates, and maintenance." },
-            { keys: ['diamond'], response: "Our absolute flagship option. The Diamond Plan (₹24,999) packs 3 Years of robust Hosting, SSL, GitHub Domain, lifetime code updates, bug patches, and top-priority response times." },
+            { keys: ['diamond'], response: "Our flagship option. The Diamond Plan (₹24,999) packs 3 Years of robust Hosting, SSL, GitHub Domain, lifetime code updates, bug patches, and top-priority response times." },
             { keys: ['domain', 'url', 'github', 'link'], response: "We utilize robust, secure GitHub Pages setups to host your custom web designs with maximum uptime across all packages." },
             { keys: ['secure', 'safe', 'ssl', 'hack', 'protection'], response: "Security is non-negotiable. Every website built by us includes a dedicated SSL Certificate to securely encrypt client sessions and build organic trust." }
         ];
