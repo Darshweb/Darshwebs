@@ -59,13 +59,13 @@
     <style>
         /* --- DESIGN SYSTEM & CSS VARIABLES --- */
         :root {
-            --primary: #00e5ff; /* Futuristic Cyan */
-            --secondary: #2979ff; /* Electric Blue */
+            --primary: #f1c96b; /* Futuristic Cyan */
+            --secondary: #c9952f; /* Electric Blue */
             --orange-main: #ff9100; /* Neon Orange for Founder & special highlights */
             --bg-dark: #070a13; /* Deep Cyberpunk Space Blue */
             --glass: rgba(255, 255, 255, 0.04);
-            --glass-border: rgba(0, 229, 255, 0.15);
-            --glass-hover-border: rgba(0, 229, 255, 0.4);
+            --glass-border: rgba(241,201,107, 0.15);
+            --glass-hover-border: rgba(241,201,107, 0.4);
             --text-color: #ffffff;
             --text-muted: #b0bec5;
             --transition-smooth: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
@@ -81,8 +81,8 @@
             font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
             background-color: var(--bg-dark);
             background-image: 
-                radial-gradient(circle at 10% 20%, rgba(41, 121, 255, 0.15) 0%, transparent 40%),
-                radial-gradient(circle at 90% 80%, rgba(0, 229, 255, 0.1) 0%, transparent 40%),
+                radial-gradient(circle at 10% 20%, rgba(45,70,140, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(241,201,107, 0.1) 0%, transparent 40%),
                 radial-gradient(circle at 50% 50%, #0c101f 0%, #03050a 100%);
             background-attachment: fixed;
             color: var(--text-color);
@@ -112,7 +112,7 @@
             transition: var(--transition-smooth);
             width: 100%;
             margin-top: 15px;
-            box-shadow: 0 4px 15px rgba(0, 229, 255, 0.2);
+            box-shadow: 0 4px 15px rgba(241,201,107, 0.2);
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -121,7 +121,7 @@
         
         .btn:hover { 
             transform: translateY(-2px); 
-            box-shadow: 0 6px 20px rgba(0, 229, 255, 0.4);
+            box-shadow: 0 6px 20px rgba(241,201,107, 0.4);
             filter: brightness(1.1);
             color: #000;
         }
@@ -137,8 +137,8 @@
             box-shadow: none;
         }
         .btn-outline:hover { 
-            background: rgba(0, 229, 255, 0.08); 
-            box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
+            background: rgba(241,201,107, 0.08); 
+            box-shadow: 0 0 15px rgba(241,201,107, 0.2);
             color: white;
         }
 
@@ -218,7 +218,7 @@
             border-radius: 24px;
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6), 0 0 30px rgba(0, 229, 255, 0.05);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6), 0 0 30px rgba(241,201,107, 0.05);
             text-align: center;
             position: relative;
             transition: var(--transition-smooth);
@@ -226,7 +226,7 @@
 
         .auth-container:hover {
             border-color: var(--glass-hover-border);
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7), 0 0 40px rgba(0, 229, 255, 0.1);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7), 0 0 40px rgba(241,201,107, 0.1);
         }
 
         .auth-container h1 { 
@@ -259,7 +259,7 @@
         }
         input:focus { 
             border-color: var(--primary); 
-            box-shadow: 0 0 10px rgba(0, 229, 255, 0.2);
+            box-shadow: 0 0 10px rgba(241,201,107, 0.2);
             background: rgba(3, 5, 10, 0.8);
         }
 
@@ -314,7 +314,7 @@
             transform: translateY(-8px); 
             background: rgba(13, 20, 38, 0.55); 
             border-color: var(--primary);
-            box-shadow: 0 12px 30px rgba(0, 229, 255, 0.15); 
+            box-shadow: 0 12px 30px rgba(241,201,107, 0.15); 
         }
         
         .plan-title { 
@@ -331,7 +331,7 @@
             margin-bottom: 20px; 
             text-align: center; 
             color: var(--primary);
-            text-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
+            text-shadow: 0 0 15px rgba(241,201,107, 0.2);
         }
         
         .plan-features {
@@ -398,7 +398,7 @@
             padding: 40px;
             max-width: 480px;
             width: 100%;
-            box-shadow: 0 20px 50px rgba(0, 229, 255, 0.25);
+            box-shadow: 0 20px 50px rgba(241,201,107, 0.25);
             transform: scale(0.9);
             transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
             text-align: center;
@@ -451,7 +451,7 @@
             line-height: 1.8;
             text-align: left;
             font-size: 1.1rem;
-            box-shadow: 0 15px 45px rgba(0, 229, 255, 0.1);
+            box-shadow: 0 15px 45px rgba(241,201,107, 0.1);
         }
         .legal-content h2 { color: var(--primary); font-size: 2.4rem; border-bottom: 2px solid var(--secondary); padding-bottom: 12px; font-weight: 800; margin-top: 0; }
         .legal-content h3 { color: var(--primary); font-size: 1.5rem; margin-top: 35px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.5px; }
@@ -583,7 +583,7 @@
             height: 52px;
         }
         .captcha-refresh:hover { 
-            background: rgba(0, 229, 255, 0.1); 
+            background: rgba(241,201,107, 0.1); 
             border-color: var(--primary);
             color: white; 
         }
@@ -608,7 +608,7 @@
             justify-content: space-between;
             align-items: center;
             font-weight: 800;
-            box-shadow: 0 5px 15px rgba(0, 229, 255, 0.25);
+            box-shadow: 0 5px 15px rgba(241,201,107, 0.25);
             transition: var(--transition-smooth);
         }
         #chat-header:hover {
@@ -635,7 +635,7 @@
             gap: 12px;
         }
         .msg { padding: 10px 14px; border-radius: 12px; font-size: 0.9rem; max-width: 85%; word-wrap: break-word; line-height: 1.4; }
-        .bot-msg { background: rgba(0, 229, 255, 0.08); color: #e2e8f0; align-self: flex-start; border-left: 3px solid var(--primary); border-top-left-radius: 2px; }
+        .bot-msg { background: rgba(241,201,107, 0.08); color: #e2e8f0; align-self: flex-start; border-left: 3px solid var(--primary); border-top-left-radius: 2px; }
         .user-msg { background: rgba(255, 145, 0, 0.08); color: #ffcc80; align-self: flex-end; text-align: left; border-right: 3px solid var(--orange-main); border-top-right-radius: 2px; }
         .thinking { opacity: 0.8; font-style: italic; display: flex; align-items: center; gap: 6px; }
         .thinking .dot { font-weight: bold; letter-spacing: 2px; min-width: 20px; }
@@ -825,8 +825,60 @@
             }
         }
     </style>
+<style>
+:root{--bg-dark:#050816}
+body{background:radial-gradient(ellipse at 50% 0,#17244d,#050816 55%,#000) fixed}
+main{display:block;width:100%}#auth-section{display:flex;justify-content:center;width:100%}
+.btn:not(.btn-outline){background:linear-gradient(110deg,#a8761d,#ffe9a8,#c9952f);color:#141006}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#hero{text-align:center;padding:clamp(32px,8vw,88px) 16px 24px}
+#hero h1{font:700 clamp(2rem,8vw,5rem)/1.05 Georgia,serif;margin:0;background:linear-gradient(100deg,#c9952f 30%,#fff6d5 50%,#c9952f 70%) 0/250%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sweep 5s linear infinite}
+#hero h2{font-size:clamp(1.3rem,4.5vw,2.4rem)}#hero p{max-width:56ch;margin:0 auto 24px;line-height:1.6}
+#hero .btn{width:auto;margin:6px}
+@keyframes sweep{to{background-position:-250%}}
+.plans-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));width:100%}
+.plan-card{min-width:0;border:1px solid #c9952f88}.plan-card.featured{border:2px solid #ffe9a8;box-shadow:0 0 32px #c9952f66}
+.plan-card.wait{opacity:0;translate:0 40px}.plan-card{transition:opacity .7s,translate .7s,transform .2s,box-shadow .3s}
+.plan-price s{display:block;font-size:1rem;opacity:.65}.plan-price strong{font-size:clamp(1.8rem,7vw,2.4rem);color:#ffe9a8}
+.sale{text-align:center;font-size:.85rem}.sale b{display:inline-block;background:#8f1d2c;padding:4px 10px;border-radius:99px;margin-right:6px;animation:beat 2.4s infinite}
+@keyframes beat{50%{scale:1.08}}
+#intro,#film{position:fixed;inset:0;z-index:100000;background:radial-gradient(circle,#152149,#02030a 70%);transition:opacity .9s}
+#intro{display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:min(3vh,22px);overflow:auto;padding:16px;text-align:center}
+#intro p{margin:0;letter-spacing:.08em;color:#f6dfa0}#intro p,#enter{transition:opacity .4s}#enter{width:auto;flex:none}
+#env{all:unset;cursor:pointer;position:relative;flex:none;width:min(84vw,440px,66vh);aspect-ratio:3/2;margin-top:6vh;animation:float 4s ease-in-out infinite;filter:drop-shadow(0 24px 30px #000) drop-shadow(0 0 16px #c9952f66)}
+#env:focus-visible{outline:2px solid #fff;outline-offset:8px}
+#env span{position:absolute;inset:0}
+.e-back{background:#72541c}
+#env .e-card{inset:7% 6%;z-index:2;background:#fff8e6;color:#4a3608;display:grid;place-content:center;font:clamp(.8rem,3vw,1.1rem) Georgia,serif;transition:transform 1s .6s}
+.e-card b{font-size:2.6em}
+.e-front{z-index:3;background:linear-gradient(115deg,#a8761d,#f7db8c 45%,#b4832a 55%,#e8c15f) 0/220%;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);animation:sweep 7s linear infinite}
+.e-flap{z-index:4;background:linear-gradient(#ffe6a0,#a8761d);clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .8s,z-index 0s .4s}
+#env .e-seal{inset:auto;left:50%;top:58%;translate:-50% -50%;z-index:5;width:22%;aspect-ratio:1;border-radius:50%;display:grid;place-content:center;background:radial-gradient(circle at 35% 30%,#fff1bd,#c58f22 55%,#6d4a0c);color:#3b2902;font:bold clamp(.8rem,3.4vw,1.2rem) Georgia;box-shadow:0 0 22px #ffd56a;transition:.5s}
+.open .e-flap{z-index:1!important;transform:perspective(900px) rotateX(180deg)}.open .e-card{transform:translateY(-52%)}.open #env .e-seal{opacity:0;scale:1.8}
+.open p,.open #enter{opacity:0}
+#intro i{position:absolute;width:4px;height:4px;border-radius:50%;background:#ffe39a;box-shadow:0 0 8px #ffc94d;animation:beat 3s infinite,float 5s infinite;pointer-events:none}
+@keyframes float{50%{transform:translateY(-10px) rotate(1deg)}}
+#film video{width:100%;height:100%;object-fit:contain}
+#mute{position:absolute;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:auto}
+#spin,#fail{position:absolute;inset:0;margin:auto;height:fit-content;width:fit-content;text-align:center;background:#000c;padding:16px;border-radius:12px}
+.gone{opacity:0;pointer-events:none}
+@media(max-width:600px){.offer-btn{left:auto;right:12px;bottom:72px}.offer-popup{left:12px;right:12px;bottom:130px;width:auto}footer{padding-bottom:140px}}
+.nav-right{min-width:0;max-width:100%;flex-wrap:wrap;justify-content:center}#user-display{min-width:0;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}}
+</style>
 </head>
 <body>
+<div id="intro" role="dialog" aria-label="New Year 2027 invitation">
+<p>A NEW YEAR SURPRISE AWAITS...</p>
+<button id="env" type="button" aria-label="Open your New Year invitation"><span class="e-back"></span><span class="e-card"><b>2027</b>Darsh Web Developers</span><span class="e-front"></span><span class="e-flap"></span><span class="e-seal">2027</span></button>
+<button id="enter" type="button" class="btn">ENTER 2027</button>
+<p>CLICK TO OPEN YOUR NEW YEAR EXPERIENCE</p></div>
+<div id="film" class="hidden"><video src="gemini_generated_video_7c83d652.mp4" playsinline preload="auto"></video>
+<div id="spin" class="hidden" role="status">Loading…</div>
+<button id="mute" type="button" class="btn">Mute</button>
+<div id="fail" class="hidden" role="alert"><p>The video could not play.</p><button type="button" class="btn" id="retry">Retry video</button> <button type="button" class="btn btn-outline" id="skip">Continue to website</button></div></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
 
     <!-- DYNAMIC ISLAND ALERTS -->
     <div id="custom-alert" aria-live="assertive">
@@ -864,6 +916,9 @@
 
     <!-- MAIN CONTENT AREA -->
     <main>
+<section id="hero"><h1>HAPPY NEW YEAR 2027!</h1><h2>FLAT 50% OFF ON ALL WEBSITE PLANS</h2>
+<p>Start 2027 with a powerful online presence. Give your business a professional website at an incredible New Year price.</p>
+<button type="button" class="btn" data-go="login">EXPLORE SALE PLANS</button><button type="button" class="btn btn-outline" data-go="register">GET YOUR WEBSITE NOW</button></section>
         <!-- AUTHENTICATION LAYOUT -->
         <section id="auth-section">
             <!-- LOGIN SECTION -->
@@ -939,7 +994,7 @@
                 <!-- Basic -->
                 <article class="plan-card">
                     <h2 class="plan-title">Basic</h2>
-                    <div class="plan-price">₹5,099</div>
+                    <div class="plan-price"><s aria-label="Original price ₹5,099">₹5,099</s><strong>₹2,549.50</strong></div><p class="sale"><b>50% OFF</b> New Year 2027 special price</p>
                     <ul class="plan-features">
                         <li>SSL Certificate <span>✅</span></li>
                         <li>3 Months Hosting <span>✅</span></li>
@@ -951,13 +1006,13 @@
                         <li>Website in 4-7 days <span>✅</span></li>
                         <li>Customer Support <span>✅</span></li>
                     </ul>
-                    <button class="btn" onclick="triggerEmailCompose('Basic (₹5,099)')">Select Basic</button>
+                    <button class="btn" onclick="triggerEmailCompose('Basic (₹2,549.50)')">Select Basic</button>
                 </article>
 
                 <!-- Advanced -->
-                <article class="plan-card" style="border-color: var(--secondary);">
+                <article class="plan-card">
                     <h2 class="plan-title">Advanced</h2>
-                    <div class="plan-price">₹8,499</div>
+                    <div class="plan-price"><s aria-label="Original price ₹8,499">₹8,499</s><strong>₹4,249.50</strong></div><p class="sale"><b>50% OFF</b> New Year 2027 special price</p>
                     <ul class="plan-features">
                         <li>SSL Certificate <span>✅</span></li>
                         <li>6 Month Hosting <span>✅</span></li>
@@ -969,13 +1024,13 @@
                         <li>Website in 4-7 days <span>✅</span></li>
                         <li>Customer Support <span>✅</span></li>
                     </ul>
-                    <button class="btn" onclick="triggerEmailCompose('Advanced (₹8,499)')">Select Advanced</button>
+                    <button class="btn" onclick="triggerEmailCompose('Advanced (₹4,249.50)')">Select Advanced</button>
                 </article>
 
                 <!-- Ultra -->
-                <article class="plan-card" style="box-shadow: 0 0 15px rgba(0, 229, 255, 0.25); border-color: var(--primary);">
-                    <h2 class="plan-title" style="text-shadow: 0 0 10px var(--primary);">Ultra</h2>
-                    <div class="plan-price">₹11,999</div>
+                <article class="plan-card featured">
+                    <h2 class="plan-title">Ultra</h2>
+                    <div class="plan-price"><s aria-label="Original price ₹11,999">₹11,999</s><strong>₹5,999.50</strong></div><p class="sale"><b>50% OFF</b> New Year 2027 special price</p>
                     <ul class="plan-features">
                         <li>SSL Certificate <span>✅</span></li>
                         <li>1 Year Hosting <span>✅</span></li>
@@ -987,13 +1042,13 @@
                         <li>Website in 4-7 days <span>✅</span></li>
                         <li>Customer Support <span>✅</span></li>
                     </ul>
-                    <button class="btn" onclick="triggerEmailCompose('Ultra (₹11,999)')">Select Ultra</button>
+                    <button class="btn" onclick="triggerEmailCompose('Ultra (₹5,999.50)')">Select Ultra</button>
                 </article>
 
                 <!-- Diamond -->
-                <article class="plan-card" style="box-shadow: 0 0 20px rgba(0, 229, 255, 0.3); border-color: var(--primary);">
-                    <h2 class="plan-title" style="text-shadow: 0 0 12px var(--primary);">Diamond</h2>
-                    <div class="plan-price">₹24,999</div>
+                <article class="plan-card">
+                    <h2 class="plan-title">Diamond</h2>
+                    <div class="plan-price"><s aria-label="Original price ₹24,999">₹24,999</s><strong>₹12,499.50</strong></div><p class="sale"><b>50% OFF</b> New Year 2027 special price</p>
                     <ul class="plan-features">
                         <li>SSL Certificate <span>✅</span></li>
                         <li>3 Year Hosting <span>✅</span></li>
@@ -1005,7 +1060,7 @@
                         <li>Website in 4-7 days <span>✅</span></li>
                         <li>Customer Support <span>✅</span></li>
                     </ul>
-                    <button class="btn" onclick="triggerEmailCompose('Diamond (₹24,999)')">Select Diamond</button>
+                    <button class="btn" onclick="triggerEmailCompose('Diamond (₹12,499.50)')">Select Diamond</button>
                 </article>
             </div>
         </section>
@@ -1022,7 +1077,7 @@
                     <p style="color: #cfd8dc; font-size: 0.95rem; line-height: 1.6;">
                         Please contact us on <strong>webdevelopersdarsh@gmail.com</strong> if your compose windows did not open. We will get in touch with you in less than 24 hours.
                     </p>
-                    <div style="margin: 20px 0; padding: 15px; background: rgba(0, 229, 255, 0.05); border-radius: 8px; border-left: 4px solid var(--primary);">
+                    <div style="margin: 20px 0; padding: 15px; background: rgba(241,201,107, 0.05); border-radius: 8px; border-left: 4px solid var(--primary);">
                         <span style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; display: block; letter-spacing: 0.5px;">Your Selected Plan</span>
                         <strong id="user-current-plan" style="color: var(--primary); font-size: 1.65rem; display: block; margin-top: 5px;">Loading...</strong>
                     </div>
@@ -1120,7 +1175,7 @@
     <button class="offer-btn" onclick="toggleOffer()" aria-label="Toggle Offers">Offers</button>
     <div id="offer-popup" class="offer-popup hidden">
         <h3>Current Promotions</h3>
-        <p>There are no active offers right now. Keep checking back for limited seasonal discounts!</p>
+        <p>New Year 2027 Mega Sale: flat 50% off the Basic, Advanced, Ultra and Diamond plans.</p>
         <button class="btn btn-outline" onclick="toggleOffer()">Close</button>
     </div>
 
@@ -1227,7 +1282,7 @@
             for (let i = 0; i < 30; i++) {
                 ctx.beginPath();
                 ctx.arc(Math.random() * width, Math.random() * height, Math.random() * 2, 0, Math.PI * 2);
-                ctx.fillStyle = `rgba(0, 229, 255, ${Math.random() * 0.15})`;
+                ctx.fillStyle = `rgba(241,201,107, ${Math.random() * 0.15})`;
                 ctx.fill();
             }
 
@@ -1247,8 +1302,8 @@
                 ctx.rotate(angle);
                 
                 // Cyan Glow Theme for characters
-                ctx.fillStyle = i % 2 === 0 ? '#00e5ff' : '#2979ff';
-                ctx.shadowColor = 'rgba(0, 229, 255, 0.5)';
+                ctx.fillStyle = i % 2 === 0 ? '#f1c96b' : '#c9952f';
+                ctx.shadowColor = 'rgba(241,201,107, 0.5)';
                 ctx.shadowBlur = 4;
                 ctx.fillText(char, 0, 0);
                 ctx.restore();
@@ -1260,7 +1315,7 @@
                 ctx.lineWidth = 1.2 + Math.random() * 1.2;
                 ctx.moveTo(Math.random() * width, Math.random() * height);
                 ctx.lineTo(Math.random() * width, Math.random() * height);
-                ctx.strokeStyle = `rgba(0, 229, 255, ${0.15 + Math.random() * 0.2})`;
+                ctx.strokeStyle = `rgba(241,201,107, ${0.15 + Math.random() * 0.2})`;
                 ctx.stroke();
             }
 
@@ -1436,7 +1491,7 @@
             closeEmailModal();
 
             // Trigger the auto email compose in a new window/tab
-            window.open(launchUrl, '_blank');
+            if (type === 'gmail') window.open(launchUrl, '_blank', 'noopener'); else window.location.href = launchUrl;
         }
 
         function applyPlanSelection(planName) {
@@ -1454,6 +1509,7 @@
 
         function showPlans() {
             hideEverything();
+            document.getElementById('hero').classList.remove('hidden');
             header.classList.remove('hidden');
             plansSection.classList.remove('hidden');
             document.getElementById('user-display').innerText = currentUserEmail || '';
@@ -1461,10 +1517,11 @@
 
         function showMainWebsite(planName) {
             hideEverything();
+            document.getElementById('hero').classList.remove('hidden');
             header.classList.remove('hidden');
             mainWebsite.classList.remove('hidden');
             document.getElementById('user-display').innerText = currentUserEmail || '';
-            document.getElementById('user-current-plan').innerText = planName || 'No Plan Active';
+            document.getElementById('user-current-plan').innerText = (planName || 'No Plan Active').replace(/5,099|8,499|11,999|24,999/, p => ({'5,099':'2,549.50','8,499':'4,249.50','11,999':'5,999.50','24,999':'12,499.50'})[p]);
         }
 
         function hideEverything() {
@@ -1473,6 +1530,7 @@
             mainWebsite.classList.add('hidden');
             policySection.classList.add('hidden');
             founderSection.classList.add('hidden');
+            document.getElementById('hero').classList.add('hidden');
         }
 
         function getUserData(email) {
@@ -1488,6 +1546,7 @@
         function closeFounder() { founderSection.classList.add('hidden'); restorePreviousView(); }
         function changePlan() { mainWebsite.classList.add('hidden'); plansSection.classList.remove('hidden'); }
         function restorePreviousView() {
+            document.getElementById('hero').classList.remove('hidden');
             if (!currentUserEmail) {
                 authSection.classList.remove('hidden');
             } else {
@@ -1512,16 +1571,16 @@
         const THINK_TIMES = [2, 3, 4, 5]; // Faster response times (seconds) for dynamic feel
         const aiKnowledge = [
             { keys: ['hi', 'hello', 'hey', 'start', 'greet', 'who are you'], response: "Glad to meet you! I am the Darsh AI. How can I assist you with your digital venture today?" },
-            { keys: ['price', 'cost', 'money', 'rupees', 'how much', 'cheap', 'pay'], response: "Our tier plans are: Free Trial (₹0), Basic (₹5,099), Advanced (₹8,499), Ultra (₹11,999), and Diamond (₹24,999)." },
+            { keys: ['price', 'cost', 'money', 'rupees', 'how much', 'cheap', 'pay'], response: "Our tier plans are: Free Trial (₹0), Basic (₹2,549.50, 50% off ₹5,099), Advanced (₹4,249.50, 50% off ₹8,499), Ultra (₹5,999.50, 50% off ₹11,999), and Diamond (₹12,499.50, 50% off ₹24,999)." },
             { keys: ['recommend', 'best plan', 'suggest', 'which one', 'help me choose'], response: "For starting agencies, we suggest our Basic Package. If you represent an established enterprise looking for a prolonged premium edge, the Ultra Plan (1 Year Hosting + Full Maintenance) is our best value package." },
             { keys: ['founder', 'darsh', 'korale', 'ceo', 'who made', 'boss'], response: "Darsh Korale is the Founder of Darsh Web Developers. He is an enthusiastic student of web technologies, coding interactive projects, and building responsive modern websites." },
             { keys: ['time', 'days', 'fast', 'how long', 'delivery'], response: "We pride ourselves on efficiency. Projects are typically built, optimized, and deployed in 4 to 7 business days depending on design features." },
-            { keys: ['compare', 'features', 'all plans'], response: "Our hosting scales from a 5-day trial up to 3 entire years of hosting under our flagship Diamond tier (₹24,999). Every package comes standard with full SSL, GitHub Pages deployment, regular maintenance updates, and round-the-clock developer support." },
-            { keys: ['ultra'], response: "The Ultra Plan (₹11,999) features an SSL Certificate, 1 Full Year of secure Hosting, GitHub Domain, regular technical maintenance, complimentary bug resolution, iterative updates, 4-7 day rapid development, and premium user assistance." },
+            { keys: ['compare', 'features', 'all plans'], response: "Our hosting scales from a 5-day trial up to 3 entire years of hosting under our flagship Diamond tier (₹12,499.50, 50% off ₹24,999). Every package comes standard with full SSL, GitHub Pages deployment, regular maintenance updates, and round-the-clock developer support." },
+            { keys: ['ultra'], response: "The Ultra Plan (₹5,999.50, 50% off ₹11,999) features an SSL Certificate, 1 Full Year of secure Hosting, GitHub Domain, regular technical maintenance, complimentary bug resolution, iterative updates, 4-7 day rapid development, and premium user assistance." },
             { keys: ['free', 'trial'], response: "The Free Trial allows you to test drive our workflow. It includes SSL, 5 days of live hosting, and a GitHub domain to evaluate capabilities before purchasing a tier." },
-            { keys: ['advanced'], response: "The Advanced Plan (₹8,499) elevates your presence with SSL, 6 Months of high-speed Hosting, GitHub Domain, periodic code maintenance, error patches, updates, and stellar support." },
-            { keys: ['basic'], response: "The Basic Plan (₹5,099) serves as a great start. It features SSL, 3 Months of Hosting, GitHub Domain, full build, updates, and maintenance." },
-            { keys: ['diamond'], response: "Our flagship option. The Diamond Plan (₹24,999) packs 3 Years of robust Hosting, SSL, GitHub Domain, lifetime code updates, bug patches, and top-priority response times." },
+            { keys: ['advanced'], response: "The Advanced Plan (₹4,249.50, 50% off ₹8,499) elevates your presence with SSL, 6 Months of high-speed Hosting, GitHub Domain, periodic code maintenance, error patches, updates, and stellar support." },
+            { keys: ['basic'], response: "The Basic Plan (₹2,549.50, 50% off ₹5,099) serves as a great start. It features SSL, 3 Months of Hosting, GitHub Domain, full build, updates, and maintenance." },
+            { keys: ['diamond'], response: "Our flagship option. The Diamond Plan (₹12,499.50, 50% off ₹24,999) packs 3 Years of robust Hosting, SSL, GitHub Domain, lifetime code updates, bug patches, and top-priority response times." },
             { keys: ['domain', 'url', 'github', 'link'], response: "We utilize robust, secure GitHub Pages setups to host your custom web designs with maximum uptime across all packages." },
             { keys: ['secure', 'safe', 'ssl', 'hack', 'protection'], response: "Security is non-negotiable. Every website built by us includes a dedicated SSL Certificate to securely encrypt client sessions and build organic trust." }
         ];
@@ -1589,7 +1648,7 @@
             // Analyze query against pre-trained local data structure
             if (Array.isArray(aiKnowledge)) {
                 for (let item of aiKnowledge) {
-                    if (item.keys && item.keys.some(key => raw.toLowerCase().includes(key))) {
+                    if (item.keys && item.keys.some(key => new RegExp('\\b' + key + 's?\\b', 'i').test(raw))) {
                         if (item.response && item.response.trim().length) {
                             botResponse = item.response;
                         }
@@ -1614,5 +1673,60 @@
             }, ms);
         }
     </script>
+<script>
+(()=>{
+const $=q=>document.querySelector(q),intro=$('#intro'),film=$('#film'),v=$('#film video'),spin=$('#spin'),fail=$('#fail'),mute=$('#mute');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rest=[...document.body.children].filter(e=>e!==intro&&e!==film&&e.tagName!=='SCRIPT');
+rest.forEach(e=>e.inert=true);document.documentElement.style.overflow='hidden';
+for(let n=0;n<18;n++){const i=document.createElement('i');i.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:-${Math.random()*5}s`;intro.append(i)}
+let opened=false,done=false,watch,last=0,stuck=0;
+const broken=()=>{if(done)return;clearInterval(watch);v.pause();spin.classList.add('hidden');fail.classList.remove('hidden')};
+function play(){
+ fail.classList.add('hidden');spin.classList.remove('hidden');stuck=0;clearInterval(watch);
+ watch=setInterval(()=>{if(document.hidden)return;stuck=v.currentTime===last?stuck+1:0;last=v.currentTime;if(stuck>8)broken()},1000);
+ v.play().catch(()=>{v.muted=true;mute.textContent='Tap for sound';v.play().catch(broken)});
+}
+function open(){
+ if(opened)return;opened=true;
+ v.play().catch(()=>{});v.pause(); // unlocks sound on iOS within the tap
+ intro.classList.add('open');
+ setTimeout(()=>{film.classList.remove('hidden');intro.classList.add('hidden');play()},calm?100:2000);
+}
+function reveal(){
+ if(done)return;done=true;clearInterval(watch);v.pause();film.classList.add('gone');
+ rest.forEach(e=>e.inert=false);document.documentElement.style.overflow='';scrollTo(0,0);burst(innerWidth/2,innerHeight/3,90);
+ setTimeout(()=>film.remove(),900);intro.remove();
+}
+$('#env').onclick=$('#enter').onclick=open;
+v.onended=reveal;v.onerror=()=>{if(opened)broken()};
+v.onwaiting=()=>spin.classList.remove('hidden');v.onplaying=()=>spin.classList.add('hidden');
+mute.onclick=()=>{v.muted=!v.muted;mute.textContent=v.muted?'Unmute':'Mute'};
+$('#retry').onclick=()=>{v.load();play()};$('#skip').onclick=reveal;
+const c=$('#fx'),x=c.getContext('2d');let bits=[],raf,tick=0,W,H;
+const size=()=>{const d=Math.min(devicePixelRatio,1.5);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)};
+function burst(a,b,n){if(calm)return;for(let i=0;i<n;i++){const t=Math.random()*6.28,r=1+Math.random()*4;bits.push({x:a,y:b,u:Math.cos(t)*r,w:Math.sin(t)*r,l:90,h:['#ffe9a8','#c9952f','#fff','#d94a5c'][i%4]})}}
+function draw(){
+ x.clearRect(0,0,W,H);tick++;
+ if(done&&tick%200===0)burst(Math.random()*W,Math.random()*H*.5,W<600?30:55);
+ if(tick%(W<600?14:7)===0)bits.push({x:Math.random()*W,y:H,u:0,w:-.8,l:200,h:'#f1c96b',f:1});
+ bits=bits.filter(p=>--p.l>0);
+ for(const p of bits){p.x+=p.u;p.y+=p.w;if(!p.f)p.w+=.04;x.globalAlpha=Math.min(1,p.l/60)*.7;x.fillStyle=p.h;x.fillRect(p.x,p.y,2.5,2.5)}
+ raf=requestAnimationFrame(draw);
+}
+size();addEventListener('resize',size);if(!calm)draw();
+document.addEventListener('visibilitychange',()=>{cancelAnimationFrame(raf);if(!document.hidden){if(!calm)draw();if(opened&&!done&&!film.classList.contains('hidden')&&fail.classList.contains('hidden'))play()}});
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{
+ if(currentUserEmail){showPlans();$('.plans-grid').scrollIntoView({behavior:'smooth'})}
+ else{toggleAuth(b.dataset.go);$('#auth-section').scrollIntoView({behavior:'smooth'});showUIAlert('Log in or create an account to choose a sale plan.','success')}
+});
+const cards=document.querySelectorAll('.plan-card');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('wait');io.unobserve(e.target)}}));cards.forEach(k=>{k.classList.add('wait');io.observe(k)})}
+cards.forEach(k=>{k.onpointermove=e=>{if(calm||e.pointerType!=='mouse')return;const r=k.getBoundingClientRect();k.style.transform=`perspective(800px) rotateX(${(.5-(e.clientY-r.top)/r.height)*5}deg) rotateY(${((e.clientX-r.left)/r.width-.5)*5}deg)`};k.onpointerleave=()=>k.style.transform=''});
+document.querySelectorAll('.switch-link,.agree-link,.founder-link,.footer-links span,#chat-header').forEach(e=>{e.tabIndex=0;e.setAttribute('role','button');e.addEventListener('keydown',k=>{if(k.key==='Enter'||k.key===' '){k.preventDefault();e.click()}})});
+$('.agree-link').addEventListener('click',e=>e.preventDefault()); // no longer ticks the checkbox
+['#login-captcha-input','#login-pass'].forEach(q=>$(q).addEventListener('keydown',e=>{if(e.key==='Enter')handleLogin()}));
+})();
+</script>
 </body>
 </html>
